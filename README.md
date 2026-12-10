@@ -6,7 +6,7 @@ An AI-assisted, IoT-based obstacle detection system designed to help visually im
  
 ## 📌 Problem Statement
  
-Visually impaired individuals often rely on canes or human assistance to navigate unfamiliar environments, which can be limiting and sometimes unsafe. This project aims to provide an affordable, wearable-style electronic aid that detects obstacles in real time and alerts the user through intuitive audio feedback — without requiring internet connectivity or complex hardware.
+Visually impaired individuals often rely on canes or human assistance to navigate unfamiliar environments, which can be limiting and sometimes unsafe. This project aims to provide an affordable, wearable-style electronic aid that detects obstacles in real time and alerts the user through intuitive audio feedback — without requiring internet connectivity or complex hardware. 
  
 ---
  
